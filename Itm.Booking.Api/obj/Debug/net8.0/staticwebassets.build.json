@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "5f7qYEuXZeV9bL8wz97Wu0jdDEWyEVhunVxflAZtheA=",
+  "Source": "Itm.Booking.Api",
+  "BasePath": "_content/Itm.Booking.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
